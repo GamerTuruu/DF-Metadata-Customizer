@@ -1,8 +1,8 @@
 # Download Analytics
 
-_Last updated: 2026-12-05 05:00 UTC_
+_Last updated: 2026-12-06 04:41 UTC_
 
-**Total Downloads: 117**
+**Total Downloads: 118**
 
 ## Graph
 
@@ -26,5 +26,5 @@ _Last updated: 2026-12-05 05:00 UTC_
 | v1.3.0 | DFMetadataCustomizer-v1.3.0-Windows.zip | 11 |
 | 1.2.1 | DF_Metadata_Customizer.zip | 23 |
 | 1.2.0 | DF_Metadata_Customizer.zip | 9 |
-| 1.0.0 | DF_Metadata_Customizer.exe | 2 |
+| 1.0.0 | DF_Metadata_Customizer.exe | 3 |
 | 1.0.0 | metadata_presets.json | 1 |
